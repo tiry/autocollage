@@ -1,0 +1,4 @@
+Pillow
+rectpack
+pandas
+click
